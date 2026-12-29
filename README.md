@@ -2,7 +2,9 @@
 
 A Windows editor, assembler and debugger for university assembly labs.
 
-**[See it in motion on the project page](https://harris-py.github.io/projects/emu8086-lab-studio.html)**
+[![EMU8086 Lab Studio front page](images/cover.webp)](https://harris-py.github.io/projects/emu8086-lab-studio.html)
+
+**[See it on my website](https://harris-py.github.io/projects/emu8086-lab-studio.html)**
 
 ![The editor and debugger paused on the same line of a 32-bit program](images/emu-hero.webp)
 
